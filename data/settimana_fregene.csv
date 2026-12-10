@@ -9,14 +9,14 @@
 2026-12-10 14:00;0,43;0,43;swell;4,7;S;7,0;12,0;NO;giallo;0,0;principianti;previsione;;;0,0;0,0;2,0;14,0;16,1
 2026-12-10 15:00;0,44;0,44;swell;4,7;S;9,0;13,0;NO;giallo;0,0;principianti;previsione;;;0,0;0,0;1,4;15,0;16,1
 2026-12-10 16:00;0,45;0,45;swell;4,7;S;8,0;15,0;NO;giallo;0,0;principianti;previsione;;;0,0;0,0;0,6;14,0;16,1
-2026-12-11 07:00;1,52;1,52;swell;6,3;SO;14,0;36,0;S;rosso;1,0;esperti;previsione;;;0,3;73,0;0,0;12,0;16,1
-2026-12-11 08:00;1,56;1,56;swell;6,3;O;8,0;22,0;S;rosso;1,0;esperti;previsione;;;0,0;40,0;0,0;14,0;16,1
+2026-12-11 07:00;1,52;1,52;swell;6,3;SO;14,0;36,0;S;rosso;1,0;esperti;previsione;;;0,3;65,0;0,0;12,0;16,1
+2026-12-11 08:00;1,56;1,56;swell;6,3;O;8,0;22,0;S;rosso;1,0;esperti;previsione;;;0,0;30,0;0,0;14,0;16,1
 2026-12-11 09:00;1,68;1,68;swell;6,9;SO;11,0;19,0;E;verde;0,0;nessuno (troppo grosso);previsione;;;0,0;18,0;0,5;12,0;16,1
-2026-12-11 10:00;1,83;1,83;swell;7,6;SO;18,0;28,0;E;verde;0,0;nessuno (troppo grosso);previsione;;;0,0;10,0;1,2;12,0;16,2
+2026-12-11 10:00;1,83;1,83;swell;7,6;SO;18,0;28,0;E;verde;0,0;nessuno (troppo grosso);previsione;;;0,0;0,0;1,2;12,0;16,2
 2026-12-11 11:00;1,9;1,9;swell;8,4;SO;14,0;28,0;E;verde;0,0;nessuno (troppo grosso);previsione;;;0,0;0,0;2,0;14,0;16,2
 2026-12-11 12:00;1,88;1,88;swell;8,4;SO;8,0;24,0;NE;verde;0,0;nessuno (troppo grosso);previsione;;;0,0;3,0;2,2;15,0;16,2
-2026-12-11 13:00;1,78;1,78;swell;8,4;SO;13,0;20,0;NE;verde;0,0;nessuno (troppo grosso);previsione;;;0,0;0,0;1,2;15,0;16,2
-2026-12-11 14:00;1,64;1,64;swell;7,6;SO;12,0;21,0;NE;verde;0,0;nessuno (troppo grosso);previsione;;;0,0;0,0;0,6;15,0;16,2
+2026-12-11 13:00;1,78;1,78;swell;8,4;SO;13,0;20,0;NE;verde;0,0;nessuno (troppo grosso);previsione;;;0,0;3,0;1,2;15,0;16,2
+2026-12-11 14:00;1,64;1,64;swell;7,6;SO;12,0;21,0;NE;verde;0,0;nessuno (troppo grosso);previsione;;;0,0;3,0;0,6;15,0;16,2
 2026-12-11 15:00;1,51;1,51;swell;7,6;SO;11,0;20,0;NE;verde;2,5;esperti;previsione;;;0,0;0,0;0,8;15,0;16,2
 2026-12-11 16:00;1,39;1,39;swell;7,6;SO;8,0;17,0;N;grigio;3,0;esperti;previsione;;;0,0;0,0;0,6;14,0;16,2
 2026-12-12 07:00;0,75;0,75;swell;7,6;S;13,0;19,0;NE;verde;4,5;principianti;previsione;;;0,0;0,0;0,0;8,0;16,1
@@ -36,19 +36,19 @@
 2026-12-13 11:00;0,38;0,38;swell;6,9;S;10,0;22,0;E;verde;2,0;principianti;tendenza;;;0,0;0,0;1,7;12,0;15,9
 2026-12-13 12:00;0,39;0,39;swell;6,9;S;11,0;24,0;SE;giallo;1,5;principianti;tendenza;;;0,0;0,0;2,0;14,0;15,9
 2026-12-13 13:00;0,41;0,41;swell;6,9;S;15,0;31,0;S;rosso;1,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;1,6;15,0;15,9
-2026-12-13 14:00;0,44;0,44;swell;3,2;S;15,0;35,0;S;rosso;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;1,0;15,0;15,9
-2026-12-13 15:00;0,45;0,45;swell;3,2;SO;13,0;31,0;S;rosso;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;1,0;0,9;14,0;15,9
-2026-12-13 16:00;0,44;0,44;swell;3,2;SO;12,0;25,0;S;rosso;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;1,0;0,4;13,0;16,0
-2026-12-14 07:00;0,54;0,54;swell;4,3;S;10,0;21,0;NE;verde;0,0;principianti;tendenza;;;0,0;13,0;0,0;7,0;16,0
-2026-12-14 08:00;0,53;0,53;swell;4,3;S;9,0;20,0;NE;verde;0,0;principianti;tendenza;;;0,0;12,0;0,0;8,0;16,0
-2026-12-14 09:00;0,52;0,52;swell;4,3;S;8,0;21,0;NE;verde;0,0;principianti;tendenza;;;0,0;11,0;0,4;9,0;16,0
-2026-12-14 10:00;0,5;0,5;swell;4,3;S;6,0;21,0;NE;verde;0,0;principianti;tendenza;;;0,0;9,0;1,0;11,0;16,0
-2026-12-14 11:00;0,48;0,48;swell;4,3;S;4,0;20,0;NE;verde;0,0;principianti;tendenza;;;0,0;8,0;1,8;12,0;16,0
-2026-12-14 12:00;0,46;0,46;swell;4,3;S;5,0;19,0;NO;giallo;0,0;principianti;tendenza;;;0,0;6,0;2,2;14,0;16,0
-2026-12-14 13:00;0,44;0,44;swell;4,3;S;7,0;18,0;NO;giallo;0,0;principianti;tendenza;;;0,0;5,0;2,3;15,0;16,0
-2026-12-14 14:00;0,42;0,42;swell;4,3;S;8,0;19,0;NO;giallo;0,0;principianti;tendenza;;;0,0;4,0;2,0;15,0;16,0
-2026-12-14 15:00;0,41;0,41;swell;4,3;S;9,0;20,0;O;rosso;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;3,0;1,2;14,0;16,0
-2026-12-14 16:00;0,4;0,4;swell;4,3;SO;9,0;22,0;O;rosso;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;2,0;0,6;14,0;16,0
+2026-12-13 14:00;0,44;0,44;swell;3,2;S;15,0;35,0;S;rosso;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;1,0;1,0;15,0;15,9
+2026-12-13 15:00;0,45;0,45;swell;3,2;SO;13,0;31,0;S;rosso;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;2,0;0,9;14,0;15,9
+2026-12-13 16:00;0,44;0,44;swell;3,2;SO;12,0;25,0;S;rosso;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;3,0;0,4;13,0;16,0
+2026-12-14 07:00;0,54;0,54;swell;4,3;S;10,0;21,0;NE;verde;0,0;principianti;tendenza;;;0,0;10,0;0,0;7,0;16,0
+2026-12-14 08:00;0,53;0,53;swell;4,3;S;9,0;20,0;NE;verde;0,0;principianti;tendenza;;;0,0;10,0;0,0;8,0;16,0
+2026-12-14 09:00;0,52;0,52;swell;4,3;S;8,0;21,0;NE;verde;0,0;principianti;tendenza;;;0,0;10,0;0,4;9,0;16,0
+2026-12-14 10:00;0,5;0,5;swell;4,3;S;6,0;21,0;NE;verde;0,0;principianti;tendenza;;;0,0;10,0;1,0;11,0;16,0
+2026-12-14 11:00;0,48;0,48;swell;4,3;S;4,0;20,0;NE;verde;0,0;principianti;tendenza;;;0,0;10,0;1,8;12,0;16,0
+2026-12-14 12:00;0,46;0,46;swell;4,3;S;5,0;19,0;NO;giallo;0,0;principianti;tendenza;;;0,0;10,0;2,2;14,0;16,0
+2026-12-14 13:00;0,44;0,44;swell;4,3;S;7,0;18,0;NO;giallo;0,0;principianti;tendenza;;;0,0;10,0;2,3;15,0;16,0
+2026-12-14 14:00;0,42;0,42;swell;4,3;S;8,0;19,0;NO;giallo;0,0;principianti;tendenza;;;0,0;9,0;2,0;15,0;16,0
+2026-12-14 15:00;0,41;0,41;swell;4,3;S;9,0;20,0;O;rosso;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;8,0;1,2;14,0;16,0
+2026-12-14 16:00;0,4;0,4;swell;4,3;SO;9,0;22,0;O;rosso;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;7,0;0,6;14,0;16,0
 2026-12-15 08:00;0,37;0,37;swell;9,2;SO;11,0;24,0;NE;verde;2,5;principianti;tendenza;;;0,0;0,0;0,0;5,0;15,9
 2026-12-15 09:00;0,36;0,36;swell;8,4;SO;12,0;24,0;NE;verde;2,5;principianti;tendenza;;;0,0;0,0;0,5;6,0;15,9
 2026-12-15 10:00;0,35;0,35;swell;8,4;SO;12,0;24,0;NE;verde;2,5;principianti;tendenza;;;0,0;0,0;1,2;8,0;15,9
