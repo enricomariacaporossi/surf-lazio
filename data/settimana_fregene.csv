@@ -15,13 +15,13 @@
 2026-12-13 10:00;0,28;0,28;swell;6,9;S;11,0;18,0;E;verde;0,0;piatto;previsione;;;0,0;0,0;1,2;8,0;16,0
 2026-12-13 11:00;0,28;0,28;swell;6,9;S;11,0;18,0;E;verde;0,0;piatto;previsione;;;0,0;0,0;1,8;10,0;16,0
 2026-12-13 12:00;0,29;0,29;swell;6,9;SO;10,0;18,0;E;verde;0,0;piatto;previsione;;;0,0;0,0;2,2;11,0;16,0
-2026-12-13 13:00;0,31;0,31;swell;6,9;SO;10,0;17,0;E;verde;2,0;principianti;previsione;;;0,0;3,0;2,0;12,0;16,0
-2026-12-13 14:00;0,38;0,38;swell;3,2;S;10,0;17,0;E;verde;0,0;principianti;previsione;;;0,0;3,0;1,5;13,0;16,0
-2026-12-13 15:00;0,53;0,53;mare di vento;3,6;S;8,0;18,0;E;verde;0,0;principianti;previsione;;;0,0;5,0;0,7;13,0;16,1
-2026-12-13 16:00;0,67;0,67;mare di vento;3,9;S;4,0;14,0;SE;giallo;0,0;principianti;previsione;;;0,0;15,0;0,1;13,0;16,1
-2026-12-14 07:00;0,74;0,74;swell;5,7;O;11,0;20,0;NE;verde;4,0;principianti;previsione;;;0,0;8,0;0,0;9,0;16,1
-2026-12-14 08:00;0,71;0,71;swell;5,2;O;12,0;18,0;NE;verde;3,5;principianti;previsione;;;0,0;4,0;0,0;9,0;16,1
-2026-12-14 09:00;0,68;0,68;swell;5,2;SO;10,0;18,0;NE;verde;3,5;principianti;previsione;;;0,0;1,0;0,2;9,0;16,2
+2026-12-13 13:00;0,31;0,31;swell;6,9;SO;10,0;17,0;E;verde;2,0;principianti;previsione;;;0,0;0,0;2,0;12,0;16,0
+2026-12-13 14:00;0,38;0,38;swell;3,2;S;10,0;17,0;E;verde;0,0;principianti;previsione;;;0,0;0,0;1,5;13,0;16,0
+2026-12-13 15:00;0,53;0,53;mare di vento;3,6;S;8,0;18,0;E;verde;0,0;principianti;previsione;;;0,0;8,0;0,7;13,0;16,1
+2026-12-13 16:00;0,67;0,67;mare di vento;3,9;S;4,0;14,0;SE;giallo;0,0;principianti;previsione;;;0,0;18,0;0,1;13,0;16,1
+2026-12-14 07:00;0,74;0,74;swell;5,7;O;11,0;20,0;NE;verde;4,0;principianti;previsione;;;0,0;0,0;0,0;9,0;16,1
+2026-12-14 08:00;0,71;0,71;swell;5,2;O;12,0;18,0;NE;verde;3,5;principianti;previsione;;;0,0;0,0;0,0;9,0;16,1
+2026-12-14 09:00;0,68;0,68;swell;5,2;SO;10,0;18,0;NE;verde;3,5;principianti;previsione;;;0,0;0,0;0,2;9,0;16,2
 2026-12-14 10:00;0,65;0,65;swell;5,2;SO;10,0;17,0;NE;verde;3,5;principianti;previsione;;;0,0;0,0;1,0;11,0;16,2
 2026-12-14 11:00;0,61;0,61;swell;5,2;SO;11,0;19,0;NE;verde;3,0;principianti;previsione;;;0,0;0,0;1,8;13,0;16,2
 2026-12-14 12:00;0,56;0,56;swell;5,2;SO;9,0;17,0;N;grigio;3,0;principianti;previsione;;;0,0;0,0;2,2;14,0;16,2
