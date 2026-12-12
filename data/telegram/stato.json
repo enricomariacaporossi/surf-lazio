@@ -8,9 +8,12 @@
   "secret-spot|2026-12-11|10-13": 5.0,
   "secret-spot|2026-12-11|13-16": 4.5,
   "santa-severa|2026-12-11|alba-10": 4.0,
-  "fregene|2026-12-12|alba-10": 4.0,
+  "fregene|2026-12-12|alba-10": 4.5,
   "fregene|2026-12-12|10-13": 4.0,
-  "santa-severa|2026-12-12|alba-10": 2.5
+  "santa-severa|2026-12-12|alba-10": 3.5,
+  "santa-severa|2026-12-12|10-13": 3.5,
+  "santa-severa|2026-12-12|13-16": 3.5,
+  "fregene|2026-12-12|13-16": 3.5
  },
  "mattino": {
   "2026-12-09": {},
@@ -27,6 +30,16 @@
    "secret-spot": {
     "fascia": "10-13",
     "voto": 5.0
+   }
+  },
+  "2026-12-12": {
+   "santa-severa": {
+    "fascia": "alba-10",
+    "voto": 3.5
+   },
+   "fregene": {
+    "fascia": "alba-10",
+    "voto": 4.5
    }
   }
  },
