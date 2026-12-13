@@ -13,7 +13,9 @@
   "santa-severa|2026-12-12|alba-10": 3.5,
   "santa-severa|2026-12-12|10-13": 3.5,
   "santa-severa|2026-12-12|13-16": 3.5,
-  "fregene|2026-12-12|13-16": 3.5
+  "fregene|2026-12-12|13-16": 3.5,
+  "fregene|2026-12-14|alba-10": 4.0,
+  "fregene|2026-12-14|10-13": 3.5
  },
  "mattino": {
   "2026-12-10": {},
@@ -39,6 +41,16 @@
    "fregene": {
     "fascia": "alba-10",
     "voto": 4.5
+   }
+  },
+  "2026-12-13": {
+   "santa-severa": {
+    "fascia": "alba-10",
+    "voto": 2.0
+   },
+   "fregene": {
+    "fascia": "13-16",
+    "voto": 2.0
    }
   }
  },
