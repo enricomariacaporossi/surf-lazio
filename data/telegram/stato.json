@@ -1,24 +1,7 @@
 {
  "offset": 273248179,
- "avvisi": {
-  "fregene|2026-12-14|alba-10": 4.0,
-  "fregene|2026-12-14|10-13": 3.5
- },
+ "avvisi": {},
  "mattino": {
-  "2026-12-14": {
-   "santa-severa": {
-    "fascia": "alba-10",
-    "voto": 3.0
-   },
-   "fregene": {
-    "fascia": "alba-10",
-    "voto": 4.0
-   },
-   "secret-spot": {
-    "fascia": "alba-10",
-    "voto": 2.0
-   }
-  },
   "2026-12-15": {},
   "2026-12-16": {},
   "2026-12-17": {}
