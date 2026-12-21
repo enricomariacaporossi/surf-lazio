@@ -1,11 +1,12 @@
 {
  "offset": 273248179,
  "avvisi": {
-  "santa-severa|2026-12-22|alba-10": 4.0,
-  "santa-severa|2026-12-22|10-13": 3.5,
+  "santa-severa|2026-12-22|alba-10": 4.5,
+  "santa-severa|2026-12-22|10-13": 4.0,
   "fregene|2026-12-22|alba-10": 4.5,
-  "fregene|2026-12-22|10-13": 3.5,
-  "secret-spot|2026-12-22|alba-10": 4.0
+  "fregene|2026-12-22|10-13": 4.5,
+  "secret-spot|2026-12-22|alba-10": 4.0,
+  "secret-spot|2026-12-22|10-13": 3.5
  },
  "mattino": {
   "2026-12-18": {},
