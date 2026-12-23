@@ -29,6 +29,16 @@
     "fascia": "alba-10",
     "voto": 3.0
    }
+  },
+  "2026-12-23": {
+   "santa-severa": {
+    "fascia": "13-16",
+    "voto": 2.0
+   },
+   "fregene": {
+    "fascia": "13-16",
+    "voto": 2.5
+   }
   }
  },
  "collegati": 1
