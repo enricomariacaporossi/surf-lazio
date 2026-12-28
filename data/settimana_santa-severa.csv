@@ -1,13 +1,4 @@
 ﻿ora;onda_m;onda_largo_m;parte;periodo_s;provenienza_onda;vento_kmh;raffiche_kmh;provenienza_vento;colore_vento;voto;livello;fiducia;scaduta;tappa_fronte;pioggia_mm;prob_pioggia;uv;aria_c;acqua_c
-2026-12-28 08:00;0,52;0,52;swell;4,7;SO;7,0;10,0;N;grigio;0,0;principianti;previsione;;;0,0;0,0;0,0;11,0;15,7
-2026-12-28 09:00;0,52;0,52;swell;4,7;S;6,0;10,0;N;grigio;0,0;principianti;previsione;;;0,0;0,0;0,4;12,0;15,7
-2026-12-28 10:00;0,54;0,54;swell;7,6;S;3,0;8,0;N;grigio;3,5;principianti;previsione;;;0,0;0,0;1,0;12,0;15,7
-2026-12-28 11:00;0,58;0,58;swell;7,6;S;1,0;4,0;S;rosso;3,0;intermedi, principianti sulle schiume;previsione;;;0,0;0,0;1,8;13,0;15,7
-2026-12-28 12:00;0,6;0,6;swell;7,6;S;2,0;3,0;S;rosso;3,0;intermedi, principianti sulle schiume;previsione;;;0,0;0,0;2,2;13,0;15,7
-2026-12-28 13:00;0,62;0,62;swell;7,6;S;6,0;9,0;SO;rosso;2,5;intermedi, principianti sulle schiume;previsione;;;0,0;0,0;2,4;14,0;15,7
-2026-12-28 14:00;0,62;0,62;swell;7,6;S;10,0;14,0;O;rosso;2,5;intermedi, principianti sulle schiume;previsione;;;0,0;0,0;2,0;14,0;15,7
-2026-12-28 15:00;0,6;0,6;swell;7,6;S;9,0;13,0;O;rosso;2,5;intermedi, principianti sulle schiume;previsione;;;0,0;0,0;1,4;14,0;15,7
-2026-12-28 16:00;0,58;0,58;swell;7,6;S;10,0;14,0;O;rosso;2,5;intermedi, principianti sulle schiume;previsione;;;0,0;0,0;0,7;14,0;15,7
 2026-12-29 08:00;0,23;0,23;swell;5,7;S;6,0;9,0;NE;verde;0,0;piatto;previsione;;;0,0;0,0;0,0;11,0;15,6
 2026-12-29 09:00;0,15;0,23;swell;5,7;SE;5,0;9,0;NE;verde;0,0;piatto;previsione;;;0,0;0,0;0,4;12,0;15,6
 2026-12-29 10:00;0,15;0,23;swell;5,7;SE;4,0;8,0;E;verde;0,0;piatto;previsione;;;0,0;0,0;1,1;12,0;15,6
@@ -26,15 +17,15 @@
 2026-12-30 14:00;1,18;1,18;mare di vento;4,7;S;24,0;30,0;E;verde;0,0;intermedi, principianti sulle schiume;previsione;;2;0,1;18,0;0,8;14,0;15,5
 2026-12-30 15:00;0,75;1,15;mare di vento;4,7;S;30,0;39,0;SE;giallo;0,0;intermedi, principianti sulle schiume;previsione;;2;0,1;23,0;0,6;15,0;15,4
 2026-12-30 16:00;0,7;1,07;mare di vento;4,7;S;26,0;37,0;S;rosso;0,0;intermedi, principianti sulle schiume;previsione;;2;0,4;35,0;0,3;15,0;15,4
-2026-12-31 08:00;1,59;1,59;mare di vento;5,2;SO;35,0;46,0;S;rosso;0,5;nessuno;tendenza;;3;0,0;24,0;0,0;15,0;15,4
-2026-12-31 09:00;1,66;1,66;mare di vento;5,7;SO;33,0;44,0;S;rosso;0,5;nessuno;tendenza;;3;0,0;22,0;0,2;15,0;15,4
-2026-12-31 10:00;1,68;1,68;mare di vento;5,7;S;32,0;42,0;S;rosso;0,5;nessuno;tendenza;;3;0,0;20,0;0,7;16,0;15,4
-2026-12-31 11:00;1,7;1,7;mare di vento;5,7;S;35,0;44,0;S;rosso;0,5;nessuno;tendenza;;3;0,0;14,0;1,6;16,0;15,4
-2026-12-31 12:00;1,7;1,7;mare di vento;5,7;S;36,0;45,0;S;rosso;0,5;nessuno;tendenza;;3;0,0;8,0;2,2;16,0;15,4
-2026-12-31 13:00;1,68;1,68;mare di vento;5,7;S;35,0;45,0;S;rosso;0,5;nessuno;tendenza;;3;0,0;5,0;2,4;16,0;15,4
-2026-12-31 14:00;1,65;1,65;mare di vento;5,7;S;23,0;48,0;SO;rosso;0,5;esperti o intermedi accompagnati;tendenza;;3;0,4;9,0;2,1;15,0;15,4
-2026-12-31 15:00;1,59;1,59;mare di vento;5,7;SO;20,0;44,0;SO;rosso;1,0;esperti o intermedi accompagnati;tendenza;;4;0,3;18,0;1,5;15,0;15,4
-2026-12-31 16:00;1,52;1,52;mare di vento;5,7;SO;20,0;41,0;SO;rosso;1,0;esperti o intermedi accompagnati;tendenza;;4;0,1;25,0;0,6;15,0;15,4
+2026-12-31 08:00;1,59;1,59;mare di vento;5,2;SO;35,0;46,0;S;rosso;0,5;nessuno;previsione;;3;0,0;24,0;0,0;15,0;15,4
+2026-12-31 09:00;1,66;1,66;mare di vento;5,7;SO;33,0;44,0;S;rosso;0,5;nessuno;previsione;;3;0,0;22,0;0,2;15,0;15,4
+2026-12-31 10:00;1,68;1,68;mare di vento;5,7;S;32,0;42,0;S;rosso;0,5;nessuno;previsione;;3;0,0;20,0;0,7;16,0;15,4
+2026-12-31 11:00;1,7;1,7;mare di vento;5,7;S;35,0;44,0;S;rosso;0,5;nessuno;previsione;;3;0,0;14,0;1,6;16,0;15,4
+2026-12-31 12:00;1,7;1,7;mare di vento;5,7;S;36,0;45,0;S;rosso;0,5;nessuno;previsione;;3;0,0;8,0;2,2;16,0;15,4
+2026-12-31 13:00;1,68;1,68;mare di vento;5,7;S;35,0;45,0;S;rosso;0,5;nessuno;previsione;;3;0,0;5,0;2,4;16,0;15,4
+2026-12-31 14:00;1,65;1,65;mare di vento;5,7;S;23,0;48,0;SO;rosso;0,5;esperti o intermedi accompagnati;previsione;;3;0,4;9,0;2,1;15,0;15,4
+2026-12-31 15:00;1,59;1,59;mare di vento;5,7;SO;20,0;44,0;SO;rosso;1,0;esperti o intermedi accompagnati;previsione;;4;0,3;18,0;1,5;15,0;15,4
+2026-12-31 16:00;1,52;1,52;mare di vento;5,7;SO;20,0;41,0;SO;rosso;1,0;esperti o intermedi accompagnati;previsione;;4;0,1;25,0;0,6;15,0;15,4
 2027-01-01 08:00;1,85;1,85;swell;7,6;SO;10,0;22,0;NO;giallo;3,5;esperti o intermedi accompagnati;tendenza;si;7;0,0;1,0;0,0;12,0;15,4
 2027-01-01 09:00;1,9;1,9;swell;7,6;SO;8,0;20,0;NO;giallo;4,0;esperti o intermedi accompagnati;tendenza;si;7;0,0;1,0;0,2;12,0;15,4
 2027-01-01 10:00;1,92;1,92;swell;6,9;SO;8,0;20,0;NO;giallo;3,5;esperti o intermedi accompagnati;tendenza;;7;0,0;2,0;0,8;13,0;15,4
@@ -62,3 +53,12 @@
 2027-01-03 14:00;0,82;0,82;swell;5,7;SO;25,0;56,0;O;rosso;0,5;intermedi, principianti sulle schiume;tendenza;;;0,1;77,0;1,9;13,0;15,2
 2027-01-03 15:00;0,8;0,8;swell;5,7;SO;21,0;57,0;O;rosso;1,0;intermedi, principianti sulle schiume;tendenza;;;0,1;76,0;1,4;12,0;15,2
 2027-01-03 16:00;0,78;0,78;swell;5,7;SO;17,0;59,0;O;rosso;1,0;intermedi, principianti sulle schiume;tendenza;;;0,1;74,0;0,8;11,0;15,2
+2027-01-04 08:00;1,19;1,19;mare di vento;6,3;NO;24,0;46,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,1;48,0;0,0;7,0;15,1
+2027-01-04 09:00;1,19;1,19;mare di vento;6,3;N;25,0;50,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,1;47,0;0,4;7,0;15,1
+2027-01-04 10:00;1,19;1,19;mare di vento;6,3;N;25,0;53,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,1;46,0;1,1;7,0;15,1
+2027-01-04 11:00;1,18;1,18;mare di vento;6,3;N;26,0;55,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,1;45,0;1,8;8,0;15,1
+2027-01-04 12:00;1,16;1,16;mare di vento;6,3;N;26,0;57,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,1;44,0;2,2;8,0;15,1
+2027-01-04 13:00;1,14;1,14;mare di vento;6,3;N;26,0;59,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,1;43,0;2,2;8,0;15,1
+2027-01-04 14:00;1,13;1,13;mare di vento;6,3;N;27,0;59,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;42,0;2,0;8,0;15,1
+2027-01-04 15:00;1,13;1,13;mare di vento;5,7;NO;28,0;59,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;40,0;1,5;8,0;15,0
+2027-01-04 16:00;1,13;1,13;mare di vento;5,7;NO;28,0;59,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;39,0;0,8;7,0;15,0
