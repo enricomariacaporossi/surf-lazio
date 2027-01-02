@@ -3,7 +3,8 @@
  "avvisi": {
   "santa-severa|2027-01-01|alba-10": 4.0,
   "santa-severa|2027-01-01|10-13": 4.0,
-  "secret-spot|2027-01-01|alba-10": 5.0
+  "secret-spot|2027-01-01|alba-10": 5.0,
+  "secret-spot|2027-01-03|13-16": 4.0
  },
  "mattino": {
   "2026-12-30": {},
@@ -17,7 +18,8 @@
     "fascia": "alba-10",
     "voto": 5.0
    }
-  }
+  },
+  "2027-01-02": {}
  },
  "collegati": 1
 }
