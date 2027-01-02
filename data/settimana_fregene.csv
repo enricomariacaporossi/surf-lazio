@@ -23,36 +23,36 @@
 2027-01-04 11:00;0,83;0,83;mare di vento;5,7;NO;28,0;44,0;N;grigio;0,0;intermedi, principianti sulle schiume;previsione;;6;0,0;0,0;1,8;9,0;14,4
 2027-01-04 12:00;0,77;0,77;swell;5,2;O;27,0;44,0;N;grigio;1,5;intermedi, principianti sulle schiume;previsione;;6;0,0;0,0;2,2;9,0;14,3
 2027-01-04 13:00;0,71;0,71;mare di vento;9,2;N;26,0;43,0;N;grigio;0,0;intermedi, principianti sulle schiume;previsione;;6;0,0;0,0;2,4;10,0;14,3
-2027-01-04 14:00;0,67;0,67;mare di vento;9,2;N;15,0;35,0;N;grigio;0,0;principianti;previsione;;6;0,0;0,0;2,0;9,0;14,3
-2027-01-04 15:00;0,58;0,58;swell;9,2;NO;14,0;34,0;N;grigio;3,0;principianti;previsione;;6;0,0;0,0;1,4;9,0;14,3
-2027-01-04 16:00;0,51;0,51;swell;8,4;O;13,0;30,0;N;grigio;3,0;principianti;previsione;;6;0,0;0,0;0,7;8,0;14,3
-2027-01-05 08:00;0,57;0,57;swell;5,2;O;23,0;44,0;N;grigio;1,5;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;0,0;5,0;14,0
-2027-01-05 09:00;0,55;0,55;swell;4,7;O;22,0;44,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;0,3;6,0;14,0
-2027-01-05 10:00;0,53;0,53;mare di vento;4,7;NO;21,0;44,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;0,8;7,0;14,0
-2027-01-05 11:00;0,51;0,51;swell;4,7;O;20,0;44,0;N;grigio;0,0;principianti;tendenza;;;0,0;0,0;1,6;8,0;13,9
-2027-01-05 12:00;0,48;0,48;mare di vento;4,3;NO;18,0;44,0;N;grigio;0,0;principianti;tendenza;;;0,0;0,0;2,2;9,0;13,9
-2027-01-05 13:00;0,5;0,5;mare di vento;3,9;NO;17,0;43,0;N;grigio;0,0;principianti;tendenza;;;0,0;0,0;2,3;10,0;13,9
-2027-01-05 14:00;0,53;0,53;mare di vento;3,9;NO;17,0;41,0;N;grigio;0,0;principianti;tendenza;;;0,0;0,0;2,0;10,0;13,9
-2027-01-05 15:00;0,52;0,52;swell;3,9;O;18,0;38,0;N;grigio;0,0;principianti;tendenza;;;0,0;0,0;1,4;10,0;13,9
-2027-01-05 16:00;0,47;0,47;swell;3,9;O;18,0;36,0;NO;giallo;0,0;principianti;tendenza;;;0,0;0,0;0,7;9,0;13,9
-2027-01-06 08:00;0,22;0,22;swell;7,6;SO;9,0;17,0;E;verde;0,0;piatto;tendenza;;;0,0;0,0;0,0;1,0;13,6
-2027-01-06 09:00;0,21;0,21;swell;7,6;SO;9,0;18,0;E;verde;0,0;piatto;tendenza;;;0,0;0,0;0,4;2,0;13,6
-2027-01-06 10:00;0,21;0,21;swell;7,6;SO;8,0;18,0;E;verde;0,0;piatto;tendenza;;;0,0;0,0;1,1;4,0;13,6
-2027-01-06 11:00;0,21;0,21;swell;7,6;SO;5,0;17,0;E;verde;0,0;piatto;tendenza;;;0,0;0,0;1,8;6,0;13,6
-2027-01-06 12:00;0,21;0,21;swell;7,6;SO;0,0;17,0;SE;giallo;0,0;piatto;tendenza;;1;0,0;0,0;2,4;9,0;13,6
-2027-01-06 13:00;0,21;0,21;swell;7,6;SO;3,0;16,0;O;rosso;0,0;piatto;tendenza;;;0,0;0,0;2,5;11,0;13,6
-2027-01-06 14:00;0,21;0,21;swell;6,9;SO;4,0;16,0;O;rosso;0,0;piatto;tendenza;;;0,0;0,0;2,2;11,0;13,6
-2027-01-06 15:00;0,21;0,21;swell;6,9;SO;6,0;17,0;NO;giallo;0,0;piatto;tendenza;;1;0,0;0,0;1,6;11,0;13,6
-2027-01-06 16:00;0,21;0,21;swell;6,9;SO;6,0;17,0;NO;giallo;0,0;piatto;tendenza;;1;0,0;0,0;0,8;10,0;13,6
-2027-01-07 08:00;0,4;0,4;swell;5,2;O;12,0;26,0;NE;verde;2,0;principianti;tendenza;;1;0,0;0,0;0,0;3,0;13,8
-2027-01-07 09:00;0,44;0,44;swell;4,7;SO;12,0;26,0;NE;verde;0,0;principianti;tendenza;;1;0,0;0,0;0,4;5,0;13,9
-2027-01-07 10:00;0,5;0,5;swell;4,7;SO;11,0;26,0;NE;verde;0,0;principianti;tendenza;;1;0,0;0,0;1,2;6,0;13,9
-2027-01-07 11:00;0,57;0,57;swell;4,7;SO;13,0;30,0;SE;giallo;0,0;principianti;tendenza;;;0,0;0,0;1,8;10,0;13,9
-2027-01-07 12:00;0,62;0,62;swell;4,7;SO;14,0;31,0;SE;giallo;0,0;principianti;tendenza;;;0,0;0,0;2,2;12,0;14,0
-2027-01-07 13:00;0,65;0,65;swell;5,2;SO;15,0;32,0;SE;giallo;2,0;principianti;tendenza;;;0,0;0,0;2,2;13,0;14,0
-2027-01-07 14:00;0,67;0,67;swell;5,2;SO;15,0;34,0;SE;giallo;2,0;principianti;tendenza;;;0,0;0,0;2,0;14,0;14,0
-2027-01-07 15:00;0,69;0,69;swell;5,2;SO;14,0;35,0;SE;giallo;2,5;principianti;tendenza;;;0,0;0,0;1,5;14,0;14,0
-2027-01-07 16:00;0,75;0,75;swell;5,2;SO;12,0;36,0;SE;giallo;2,5;principianti;tendenza;;;0,0;0,0;0,8;14,0;14,0
+2027-01-04 14:00;0,67;0,67;mare di vento;9,2;N;16,0;36,0;N;grigio;0,0;principianti;previsione;;6;0,0;0,0;2,0;9,0;14,3
+2027-01-04 15:00;0,58;0,58;swell;9,2;NO;17,0;35,0;N;grigio;3,0;principianti;previsione;;6;0,0;0,0;1,4;9,0;14,3
+2027-01-04 16:00;0,51;0,51;swell;8,4;O;19,0;36,0;N;grigio;2,5;principianti;previsione;;6;0,0;0,0;0,7;8,0;14,3
+2027-01-05 08:00;0,57;0,57;swell;5,2;O;23,0;44,0;N;grigio;1,5;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;0,0;4,0;14,0
+2027-01-05 09:00;0,55;0,55;swell;4,7;O;23,0;45,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;0,3;5,0;14,0
+2027-01-05 10:00;0,53;0,53;mare di vento;4,7;NO;24,0;47,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;0,8;7,0;14,0
+2027-01-05 11:00;0,51;0,51;swell;4,7;O;26,0;54,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;1,6;8,0;13,9
+2027-01-05 12:00;0,48;0,48;mare di vento;4,3;NO;27,0;56,0;NO;giallo;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;2,2;9,0;13,9
+2027-01-05 13:00;0,5;0,5;mare di vento;3,9;NO;30,0;61,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;2,3;9,0;13,9
+2027-01-05 14:00;0,53;0,53;mare di vento;3,9;NO;29,0;63,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;2,0;10,0;13,9
+2027-01-05 15:00;0,52;0,52;swell;3,9;O;28,0;64,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;1,4;10,0;13,9
+2027-01-05 16:00;0,47;0,47;swell;3,9;O;26,0;63,0;N;grigio;0,0;intermedi, principianti sulle schiume;tendenza;;;0,0;0,0;0,7;9,0;13,9
+2027-01-06 08:00;0,22;0,22;swell;7,6;SO;9,0;31,0;NE;verde;0,0;piatto;tendenza;;;0,0;0,0;0,0;5,0;13,6
+2027-01-06 09:00;0,21;0,21;swell;7,6;SO;8,0;24,0;NE;verde;0,0;piatto;tendenza;;;0,0;0,0;0,4;6,0;13,6
+2027-01-06 10:00;0,21;0,21;swell;7,6;SO;8,0;19,0;NE;verde;0,0;piatto;tendenza;;;0,0;0,0;1,1;7,0;13,6
+2027-01-06 11:00;0,21;0,21;swell;7,6;SO;6,0;16,0;NE;verde;0,0;piatto;tendenza;;;0,0;0,0;1,8;8,0;13,6
+2027-01-06 12:00;0,21;0,21;swell;7,6;SO;4,0;15,0;N;grigio;0,0;piatto;tendenza;;1;0,0;0,0;2,4;10,0;13,6
+2027-01-06 13:00;0,21;0,21;swell;7,6;SO;5,0;15,0;NO;giallo;0,0;piatto;tendenza;;1;0,0;0,0;2,5;11,0;13,6
+2027-01-06 14:00;0,21;0,21;swell;6,9;SO;8,0;17,0;NO;giallo;0,0;piatto;tendenza;;1;0,0;0,0;2,2;12,0;13,6
+2027-01-06 15:00;0,21;0,21;swell;6,9;SO;11,0;20,0;NO;giallo;0,0;piatto;tendenza;;1;0,0;0,0;1,6;12,0;13,6
+2027-01-06 16:00;0,21;0,21;swell;6,9;SO;12,0;23,0;NO;giallo;0,0;piatto;tendenza;;1;0,0;0,0;0,8;11,0;13,6
+2027-01-07 08:00;0,4;0,4;swell;5,2;O;12,0;23,0;E;verde;2,0;principianti;tendenza;;1;0,0;0,0;0,0;2,0;13,8
+2027-01-07 09:00;0,44;0,44;swell;4,7;SO;13,0;23,0;NE;verde;0,0;principianti;tendenza;;1;0,0;0,0;0,4;3,0;13,9
+2027-01-07 10:00;0,5;0,5;swell;4,7;SO;12,0;23,0;NE;verde;0,0;principianti;tendenza;;1;0,0;0,0;1,2;5,0;13,9
+2027-01-07 11:00;0,57;0,57;swell;4,7;SO;11,0;23,0;NE;verde;0,0;principianti;tendenza;;1;0,0;0,0;1,8;8,0;13,9
+2027-01-07 12:00;0,62;0,62;swell;4,7;SO;8,0;23,0;E;verde;0,0;principianti;tendenza;;1;0,0;0,0;2,2;10,0;14,0
+2027-01-07 13:00;0,65;0,65;swell;5,2;SO;6,0;22,0;E;verde;3,0;principianti;tendenza;;1;0,0;0,0;2,2;12,0;14,0
+2027-01-07 14:00;0,67;0,67;swell;5,2;SO;3,0;20,0;E;verde;3,0;principianti;tendenza;;;0,0;0,0;2,0;12,0;14,0
+2027-01-07 15:00;0,69;0,69;swell;5,2;SO;2,0;17,0;S;rosso;2,5;intermedi, principianti sulle schiume;tendenza;;1;0,0;0,0;1,5;12,0;14,0
+2027-01-07 16:00;0,75;0,75;swell;5,2;SO;2,0;14,0;SO;rosso;2,5;intermedi, principianti sulle schiume;tendenza;;1;0,0;0,0;0,8;11,0;14,0
 2027-01-08 08:00;2,03;2,03;swell;8,4;SO;2,0;20,0;N;grigio;0,0;nessuno (troppo grosso);tendenza;;;0,0;6,0;0,0;10,0;14,0
 2027-01-08 09:00;2,05;2,05;swell;8,4;SO;5,0;23,0;NO;giallo;0,0;nessuno (troppo grosso);tendenza;;;0,0;6,0;0,1;11,0;14,0
 2027-01-08 10:00;2,08;2,08;swell;8,4;SO;9,0;28,0;NO;giallo;0,0;nessuno (troppo grosso);tendenza;;4;0,0;7,0;0,2;12,0;14,0
